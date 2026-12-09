@@ -1,0 +1,50 @@
+{
+  "website": "https://www.estedent74.ru/",
+  "items": [
+    {
+      "title": "Лечение зубов у взрослых",
+      "source": "https://www.estedent74.ru/uslugi/sovremennoe-lechenie-zubov.html"
+    },
+    {
+      "title": "Детская стоматология",
+      "source": "https://www.estedent74.ru/detskaya-stomatologiya/lechenie-zubov-u-detej.html"
+    },
+    {
+      "title": "Профессиональная гигиена",
+      "source": "https://www.estedent74.ru/uslugi/profilaktika/kompleks-professionalnoj-gigienyi.html"
+    },
+    {
+      "title": "Протезирование",
+      "source": "https://www.estedent74.ru/uslugi/protezirovanie-zubov-v-chelyabinske.html"
+    },
+    {
+      "title": "Имплантация",
+      "source": "https://www.estedent74.ru/uslugi/implantaciya-zubov-v-chelyabinske.html"
+    },
+    {
+      "title": "Лечение по ОМС",
+      "source": "https://www.estedent74.ru/lechenie-zubov/lechenie-po-polisu-oms.html"
+    }
+  ],
+  "team": [
+    {
+      "title": "Деменев Максим Евгеньевич",
+      "image": "assets/team-2.webp",
+      "source": "https://www.estedent74.ru/kompaniya/personal-stomatologii-estedent.html",
+      "src": "https://www.estedent74.ru/assets/components/phpthumbof/cache/2020-oktyabr.263de6c5960d6e1cd76b5d29ae906a6d254.jpg"
+    },
+    {
+      "title": "Ведьгаева Елена Викторовна",
+      "image": "assets/team-3.webp",
+      "source": "https://www.estedent74.ru/kompaniya/personal-stomatologii-estedent.html",
+      "src": "https://www.estedent74.ru/assets/components/phpthumbof/cache/stomatology-2014-309-00.263de6c5960d6e1cd76b5d29ae906a6d254.jpg"
+    },
+    {
+      "title": "Мохова Алена Владимировна",
+      "image": "assets/team-4.webp",
+      "source": "https://www.estedent74.ru/kompaniya/personal-stomatologii-estedent.html",
+      "src": "https://www.estedent74.ru/assets/components/phpthumbof/cache/%20А.В.-20x30.263de6c5960d6e1cd76b5d29ae906a6d254.jpg"
+    }
+  ],
+  "hero": "Generated illustration of a generic dental room"
+}

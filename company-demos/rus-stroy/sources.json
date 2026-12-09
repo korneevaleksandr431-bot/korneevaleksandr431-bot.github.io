@@ -1,0 +1,62 @@
+{
+  "website": "https://rus-stroy.ru/",
+  "items": [
+    {
+      "title": "ЖК \"Аксиома\"",
+      "source": "https://rus-stroy.ru/objects/ZHilyedoma/107/",
+      "photo": "https://rus-stroy.ru/upload/iblock/4e9/4e9fbcc6525681bdd428e4df165cf95f.jpg"
+    },
+    {
+      "title": "ЖК \"Цветочные поляны сити\"",
+      "source": "https://rus-stroy.ru/objects/ZHilyedoma/106/",
+      "photo": "https://rus-stroy.ru/upload/iblock/029/02950ed526f413a3054143f6eb6cfea3.jpg"
+    },
+    {
+      "title": "Офисное здание",
+      "source": "https://rus-stroy.ru/objects/ZHilyedoma/105/",
+      "photo": "https://rus-stroy.ru/upload/iblock/620/620e82a1780242b74e36b100970cb54f.jpg"
+    },
+    {
+      "title": "ЖК \"Клубный квартал\"",
+      "source": "https://rus-stroy.ru/objects/ZHilyedoma/104/",
+      "photo": "https://rus-stroy.ru/upload/iblock/7fb/7fb38c2a7d987d8c35593a7fb88f7875.jpg"
+    },
+    {
+      "title": "Гипермаркет «Магнит», г. Минеральные воды",
+      "source": "https://rus-stroy.ru/objects/Kommercheskayanedvizhimost/28/",
+      "photo": "https://rus-stroy.ru/upload/iblock/d04/d044d9a28c7b4794c1caccea2575dc42.jpg"
+    },
+    {
+      "title": "Торгово-административное здание, ул. Кутузовская, г. Новороссийск",
+      "source": "https://rus-stroy.ru/objects/Kommercheskayanedvizhimost/15/",
+      "photo": "https://rus-stroy.ru/upload/iblock/419/4195ef68d4e33962de6b3d5f6fbfd6db.jpg"
+    },
+    {
+      "title": "Торговый центр «Реал», ул.Омская 2К, г. Ростов-на-Дону",
+      "source": "https://rus-stroy.ru/objects/Kommercheskayanedvizhimost/16/",
+      "photo": "https://rus-stroy.ru/upload/iblock/a65/a65480a47fdca795a080bb86db213fa3.jpg"
+    },
+    {
+      "title": "Завод «Бондюэль», г. Тимашевск",
+      "source": "https://rus-stroy.ru/objects/Promyshlennayanedvizhimost/110/",
+      "photo": "https://rus-stroy.ru/upload/iblock/f2c/dmg725uzn2j49bgmk07kskfh5r8qhilx.jpg"
+    },
+    {
+      "title": "Терминал 2 района ОАО «Новорослесэкспорт» г.Новороссийск",
+      "source": "https://rus-stroy.ru/objects/Promyshlennayanedvizhimost/45/",
+      "photo": "https://rus-stroy.ru/upload/iblock/076/0761e724d9ca261c7d1ea42e4a9ad189.jpg"
+    },
+    {
+      "title": "Торгово-развлекательный центр «Красная площадь», г. Анапа, г. Новороссийск",
+      "source": "https://rus-stroy.ru/objects/Fasady/33/",
+      "photo": "https://rus-stroy.ru/upload/iblock/1db/1dbe462cb8f8ee84dd5a7f5020d2d147.jpg"
+    },
+    {
+      "title": "Краевой перинатальный центр, г. Краснодар",
+      "source": "https://rus-stroy.ru/objects/Fasady/30/",
+      "photo": "https://rus-stroy.ru/upload/iblock/5a2/5a265c9718bed2d0dcdb9fb69007aa50.jpg"
+    }
+  ],
+  "team": [],
+  "hero": "https://rus-stroy.ru/upload/iblock/4e9/4e9fbcc6525681bdd428e4df165cf95f.jpg"
+}

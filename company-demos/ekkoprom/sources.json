@@ -1,0 +1,47 @@
+{
+  "website": "https://ekkoprom.ru/",
+  "items": [
+    {
+      "title": "СНК-6 пож",
+      "source": "https://ekkoprom.ru/nasha-produktsiya/snk-6-pozh-stend-ispytanij-pozharno-tekhnicheskogo-oborudovaniya",
+      "photo": "https://ekkoprom.ru/images/foto/stend-2.jpg"
+    },
+    {
+      "title": "СНК-10",
+      "source": "https://ekkoprom.ru/stendy-dlya-ispytanij-sv-snk-sg-s-20-smi-1-2-3/stend-dlya-ispytanij-snk-10",
+      "photo": "https://ekkoprom.ru/images/243.jpg"
+    },
+    {
+      "title": "С-20",
+      "source": "https://ekkoprom.ru/stendy-dlya-ispytanij-sv-snk-sg-s-20-smi-1-2-3/ctend-dlya-ispytanij-c-20",
+      "photo": "https://ekkoprom.ru/images/02-04012.jpg"
+    },
+    {
+      "title": "СГКЭ-10",
+      "source": "https://ekkoprom.ru/stendy-dlya-ispytanij-sv-snk-sg-s-20-smi-1-2-3/stend-gorizontalnyj-sg-10",
+      "photo": "https://ekkoprom.ru/images/02-4012.jpg"
+    },
+    {
+      "title": "Лестница-трансформер",
+      "source": "https://ekkoprom.ru/lestnitsa-transformer",
+      "photo": "https://ekkoprom.ru/images/155d.jpg"
+    },
+    {
+      "title": "Передвижная вышка",
+      "source": "https://ekkoprom.ru/vyshki-peredvizhnye",
+      "photo": "https://ekkoprom.ru/images/ah-004.jpg"
+    },
+    {
+      "title": "Изолирующая подставка",
+      "source": "https://ekkoprom.ru/nasha-produktsiya/podstavka-izoliruyushchaya-dielektricheskij-nastil",
+      "photo": "https://ekkoprom.ru/images/mod-img/nastil-dielectrichesiy-sm.jpg"
+    },
+    {
+      "title": "Диэлектрический щит",
+      "source": "https://ekkoprom.ru/shchit-dielektricheskij",
+      "photo": "https://ekkoprom.ru/images/uslugi/shit-dielektricheskiy.jpg"
+    }
+  ],
+  "team": [],
+  "hero": "https://ekkoprom.ru/images/foto/stend-2.jpg"
+}
