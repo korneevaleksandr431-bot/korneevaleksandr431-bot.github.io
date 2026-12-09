@@ -58,3 +58,18 @@ img[data-ambient-photo]:focus-visible{outline:3px solid #71e2ff;outline-offset:3
 @keyframes ambient-in{from{opacity:0}}
 @media(max-width:800px){body::before{inset:-12%}body::after{width:420px;height:420px;transform:translate(calc(var(--glow-x) - 210px),calc(var(--glow-y) - 210px))}.ambient-viewer{padding:12px;max-width:94vw}.ambient-viewer img{max-height:62dvh}}
 @media(prefers-reduced-motion:reduce){body::before{animation:none;filter:none;will-change:auto}body::after{display:none}body img[data-ambient-photo]{transition:none!important;transform:none!important}.ambient-pulse{display:none}::view-transition-old(root),::view-transition-new(root){animation:none}}
+
+/* Show complete source images, including banners with text near the edges. */
+body main img,body .grid img{object-fit:contain!important;object-position:center!important;border-radius:0!important;transform:none!important;max-width:100%;background:#10213c}
+body main img[data-ambient-photo]:hover,body .grid img[data-ambient-photo]:hover{transform:none!important}
+body .hero-photo,body .photo-hero{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;min-height:0!important;display:flex!important;flex-direction:column;gap:14px;padding:16px;border-radius:14px!important;overflow:visible!important}
+body .hero-photo>img,body .photo-hero>img{display:block;width:100%!important;height:auto!important;max-height:520px!important;flex:none;align-self:center;object-fit:contain!important}
+body .hero-photo .photo-label,body .photo-hero .art-label,body .photo-hero .hero-note{position:static!important;inset:auto!important;width:auto!important;max-width:100%;margin:0!important;display:block!important;flex:none}
+body.monumental .hero{min-height:0}
+body.monumental .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:45px;padding-top:65px;padding-bottom:65px}
+body.monumental .hero-copy{max-width:none}
+body.monumental .hero-photo:after{display:none}
+body.monumental .hero .photo-label{display:block}
+body .gallery-picture img,body .service-card img,body .service-thumb,body .detail-card>img,body .treatment>img,body .page-intro img,body .page-heading img,body .about-image,body .about img,body .photo-pair img,body .photo-band img,body .team-photos img,body .card img{object-fit:contain!important;object-position:center!important;padding:8px}
+body .lightbox img,body .ambient-viewer img{object-fit:contain!important;object-position:center!important;transform:none!important}
+@media(max-width:800px){body.monumental .hero-grid{grid-template-columns:1fr;gap:28px;padding-top:40px;padding-bottom:40px}body .hero-photo,body .photo-hero{padding:10px;gap:10px}body .hero-photo>img,body .photo-hero>img{max-height:380px!important}}
