@@ -1,0 +1,60 @@
+/* Shared dark neon theme for every company page. */
+@view-transition{navigation:auto}
+:root{color-scheme:dark;--ambient-phase:0s;--ambient-hue:0deg;--glow-x:50vw;--glow-y:35vh}
+html{background:#060c20}
+body{--ink:#edf4ff!important;--accent:#69ddff!important;--bg:#0b1530!important;--tint:#11213f!important;--muted:#b7c8e4!important;--line:#92baff33!important;background:#060c20!important;color:#edf4ff!important;isolation:isolate}
+body::before{content:"";position:fixed;inset:-22%;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 18% 22%,#1948b8b8,transparent 46%),radial-gradient(ellipse at 85% 22%,#6632b5a3,transparent 43%),radial-gradient(ellipse at 74% 84%,#087e9194,transparent 46%),radial-gradient(ellipse at 12% 92%,#152a70ad,transparent 48%),#060c20;animation:ambient-flow 28s ease-in-out infinite alternate;animation-delay:var(--ambient-phase);filter:hue-rotate(var(--ambient-hue));will-change:transform}
+body::after{content:"";position:fixed;z-index:-1;left:0;top:0;width:650px;height:650px;border-radius:50%;background:radial-gradient(circle,#48c9ff1e,transparent 67%);transform:translate(calc(var(--glow-x) - 325px),calc(var(--glow-y) - 325px));pointer-events:none;will-change:transform}
+@keyframes ambient-flow{0%{transform:translate(-3%,-2%) scale(1.02)}50%{transform:translate(3%,1%) scale(1.07)}100%{transform:translate(-1%,4%) scale(1.03)}}
+.nav-shell,body>header{background:#09132cdb!important;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-color:#97bdff2b!important;box-shadow:0 6px 40px #02061736}
+.demo{background:#040919e8!important;color:#b9c9e6!important;border-bottom:1px solid #78a5ef22}
+.brand,.logo,h1,h2,h3,.phone,.contact-phone,.nav-links,.links,.location{color:#edf4ff}
+.brand-mark{border-color:#69ddff}
+.eyebrow,.step-label,.technical h1 em,.care h1 em,.aleda h1 em{color:#69ddff!important}
+.hero h1 em{color:#8fbdff}
+.lead,.location,.small,.source,.photo-source,.gallery p,.gallery-side p,.about-copy p,.service-card p,.service p,.step p,.detail-body p,.detail-body ul,.treatment p,.treatment ul,details p,.brief p,.link-panel p,.photo-band .story p,.medical-note,.footer,.crumb,body>main>header p,.card p{color:#b7c8e4!important}
+.hero,.monumental .hero{background:transparent!important}
+.section.soft,.gallery-section,.facts,.strip,.panel,.price-block,.photo-band .story,.brief,.link-panel,.notice,.art,.aleda .art{background:#0b18386b!important;border-color:#96baff30!important}
+.facts,.strip{backdrop-filter:blur(12px)}
+.feature-line,.service-card,.service,.step,.price-row,details,.archive,.orbit{border-color:#96baff35!important}
+.button,.mobile-call{background:linear-gradient(120deg,#225be5,#6842dc)!important;color:#fff!important;border:1px solid #89b4ff66!important;box-shadow:0 5px 25px #265ce42e;transition:transform .2s,box-shadow .2s,filter .2s}
+.button:hover,.mobile-call:hover{box-shadow:0 0 28px #498cff60;filter:brightness(1.14);transform:translateY(-2px)}
+.button.secondary,.button.outline,.outline{background:#0b1b3d75!important;color:#e6f4ff!important;border-color:#85baff80!important}
+.button.secondary:hover,.button.outline:hover{background:#1b3c7199!important}
+.filter,.menu,.menu-toggle,.round-control{background:#0b1b3d99!important;color:#e7f2ff!important;border-color:#8fbbff66!important}
+.filter[aria-pressed=true],.round-control:hover{background:#2555c9!important;color:#fff!important;border-color:#6ebaff!important}
+.gallery-dots button{background:#9fd7ff!important}
+.gallery-dots button[aria-pressed=true]{background:#71e2ff!important;box-shadow:0 0 12px #42c8ff99}
+.detail-card,.treatment,.care .service-card,.aleda .service,.card{background:#0c1a36bb!important;border-color:#8caeff33!important;color:#edf4ff}
+.card{box-shadow:0 15px 40px #02061726}
+.card:hover{box-shadow:0 12px 40px #2c6de536!important;border-color:#7bc9ff88!important}
+.card h2{color:#edf4ff}
+.photo-label,.industry .photo-label,.art-label,.hero-note{background:#09162aee!important;color:#e8f4ff!important;border:1px solid #7eb7ff3d;backdrop-filter:blur(14px)}
+.photo-label strong{color:#e8f4ff}
+.hero-photo,.photo-hero,.care .about-image,.industry .hero-photo,.industry .service-card img,.industry .detail-card>img,.industry .gallery-picture img,.care .gallery-picture img,.materials .service-card img,.materials .detail-card>img,body[data-company=arial] .gallery-picture img{background:#10213c!important;border-color:#a1caff33!important}
+.hero-photo,.photo-hero{box-shadow:0 20px 70px #02071366,0 0 45px #3a78df13}
+.technical .hero-photo:after{background:linear-gradient(#3daaff,#795cff)!important}
+.contact,.contacts{background:linear-gradient(120deg,#07122bd9,#142553e8 58%,#15243de8)!important;border-block:1px solid #82b8ff33;color:#edf4ff}
+.contact .eyebrow{color:#69ddff!important;opacity:1}
+.contact p,.contacts p{opacity:1;color:#b7c8e4}
+.footer{background:transparent!important}
+body main img[data-ambient-photo],body .grid img[data-ambient-photo]{cursor:zoom-in;transition:transform .3s ease,filter .3s ease,box-shadow .3s ease,outline-color .3s ease;outline:1px solid transparent;outline-offset:-1px}
+@media(hover:hover) and (pointer:fine){img[data-ambient-photo]:hover{transform:translateY(-3px);filter:brightness(1.07) saturate(1.06);outline-color:#65d7ff99;box-shadow:0 9px 35px #2099ff38}}
+img[data-ambient-photo]:focus-visible{outline:3px solid #71e2ff;outline-offset:3px}
+.lightbox,.ambient-viewer{background:#081329!important;color:#edf4ff!important;border:1px solid #7ebaff66!important;box-shadow:0 0 90px #257ce633;border-radius:14px}
+.lightbox::backdrop,.ambient-viewer::backdrop{background:#020615e8;backdrop-filter:blur(12px)}
+.lightbox button{color:#edf4ff!important}
+.ambient-viewer{padding:18px;max-width:min(1100px,94vw);max-height:94dvh;width:fit-content}
+.ambient-viewer[open]{display:flex;flex-direction:column;gap:12px}
+.ambient-viewer-bar{display:flex;justify-content:space-between;align-items:center;gap:18px}
+.ambient-viewer button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border:1px solid #82bcff77;background:#10254c;color:#edf4ff;border-radius:8px;cursor:pointer}
+.ambient-viewer img{display:block;width:auto;height:auto;max-width:100%;max-height:67dvh;object-fit:contain;align-self:center;cursor:default}
+.ambient-viewer p{margin:0;color:#c5d5ef;font-size:15px;max-width:75ch}
+.ambient-viewer-nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.ambient-pulse{position:fixed;left:0;top:0;width:380px;height:380px;z-index:40;border-radius:50%;pointer-events:none;background:radial-gradient(circle,#4daaff30,transparent 65%);opacity:0}
+::view-transition-old(root){animation:ambient-out .16s ease both}
+::view-transition-new(root){animation:ambient-in .24s ease both}
+@keyframes ambient-out{to{opacity:0}}
+@keyframes ambient-in{from{opacity:0}}
+@media(max-width:800px){body::before{inset:-12%}body::after{width:420px;height:420px;transform:translate(calc(var(--glow-x) - 210px),calc(var(--glow-y) - 210px))}.ambient-viewer{padding:12px;max-width:94vw}.ambient-viewer img{max-height:62dvh}}
+@media(prefers-reduced-motion:reduce){body::before{animation:none;filter:none;will-change:auto}body::after{display:none}body img[data-ambient-photo]{transition:none!important;transform:none!important}.ambient-pulse{display:none}::view-transition-old(root),::view-transition-new(root){animation:none}}
