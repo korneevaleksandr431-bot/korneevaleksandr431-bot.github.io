@@ -1,0 +1,264 @@
+[
+  {
+    "id": "1.294",
+    "city": "Bar",
+    "area": 71,
+    "beds": 2,
+    "sea": 950,
+    "price": 220000,
+    "type": "apartment",
+    "deal": "buy",
+    "post": 11744,
+    "photos": [
+      "62d26815b644c46c",
+      "412f3b76cf0ac265",
+      "3c4b0d5a77b9ea43",
+      "post-11744-4",
+      "post-11744-5",
+      "post-11744-6"
+    ],
+    "title": {
+      "ru": "Квартира с двумя спальнями в Баре",
+      "en": "Two-bedroom apartment in Bar",
+      "me": "Dvosoban stan u Baru"
+    },
+    "description": {
+      "ru": "6-й этаж из 7, лифт. Кухня-гостиная 40 м², две спальни, два санузла и балкон. В публикации указаны вид на море и подземное парковочное место за дополнительную плату.",
+      "en": "6th floor of 7 with a lift. A 40 m² kitchen-living room, two bedrooms, two bathrooms and a balcony. The post mentions a sea view and underground parking at an additional cost.",
+      "me": "Šesti sprat od sedam, lift. Kuhinja sa dnevnim boravkom od 40 m², dvije spavaće sobe, dva kupatila i balkon. U objavi su navedeni pogled na more i garažno mjesto uz doplatu."
+    }
+  },
+  {
+    "id": "1.293",
+    "city": "Bar",
+    "area": 36,
+    "beds": 1,
+    "sea": 150,
+    "price": 130000,
+    "type": "apartment",
+    "deal": "buy",
+    "post": 11753,
+    "photos": [
+      "f267bce784c41b3b",
+      "8c21e7852cb207de",
+      "6b33c46a6372776c",
+      "post-11753-4",
+      "post-11753-5",
+      "post-11753-6"
+    ],
+    "title": {
+      "ru": "Квартира в центре с видом на море",
+      "en": "City-centre apartment with a sea view",
+      "me": "Stan u centru sa pogledom na more"
+    },
+    "description": {
+      "ru": "36 м² плюс терраса. Гостиная с кухней, спальня, санузел и небольшой остеклённый балкон. В публикации отмечены зелёный район и дом без лифта.",
+      "en": "36 m² plus a terrace. Living room with kitchen, bedroom, bathroom and a small glazed balcony. The post describes a green neighbourhood and a building without a lift.",
+      "me": "36 m² i terasa. Dnevna soba sa kuhinjom, spavaća soba, kupatilo i mali zastakljeni balkon. U objavi su navedeni zeleno okruženje i zgrada bez lifta."
+    }
+  },
+  {
+    "id": "1.303",
+    "city": "Bar",
+    "area": 58,
+    "beds": 1,
+    "sea": 200,
+    "price": 155000,
+    "type": "apartment",
+    "deal": "buy",
+    "post": 11763,
+    "photos": [
+      "c11ddadd920acbb4",
+      "7bea1b7a710e189c",
+      "f1daf7ecd19d1198",
+      "post-11763-4",
+      "post-11763-5",
+      "post-11763-6"
+    ],
+    "title": {
+      "ru": "Светлая квартира в Шушани",
+      "en": "A bright apartment in Šušanj",
+      "me": "Svijetao stan u Šušnju"
+    },
+    "description": {
+      "ru": "Пятый этаж, дом с лифтом. По публикации — квартира после капитального ремонта, боковой вид на море и гаражное место 13 м², включённое в указанную цену.",
+      "en": "Fifth floor with a lift. According to the post, the apartment has been renovated, offers a side sea view and includes a 13 m² underground garage space in the quoted price.",
+      "me": "Peti sprat, zgrada sa liftom. Prema objavi, stan je renoviran, sa bočnim pogledom na more i garažnim mjestom od 13 m² uključenim u navedenu cijenu."
+    }
+  },
+  {
+    "id": "1.304",
+    "city": "Sutomore",
+    "area": 70,
+    "beds": null,
+    "rooms": 3,
+    "sea": 1000,
+    "price": 72000,
+    "type": "house",
+    "deal": "buy",
+    "post": 11771,
+    "photos": [
+      "c5446fef5760d061",
+      "6f951af41800a93c",
+      "9e172c0b7eed693b",
+      "post-11771-4",
+      "post-11771-5",
+      "post-11771-6"
+    ],
+    "title": {
+      "ru": "Дом под ремонт в Сутоморе",
+      "en": "A renovation project in Sutomore",
+      "me": "Kuća za renoviranje u Sutomoru"
+    },
+    "description": {
+      "ru": "По публикации: дом 70 м² на участке 250 м². Гостиная, три комнаты, санузел и кладовая. Требуется капитальный ремонт. Есть огороженная территория и парковка; городская вода, септик. Количество спален отдельно не указано. Юридический статус не проверен.",
+      "en": "According to the post: a 70 m² house on a 250 m² plot. A living room, three rooms, bathroom and storage room. Major renovation is required. Fenced grounds, parking, mains water and a septic tank. The bedroom count is not specified separately. Legal status is unverified.",
+      "me": "Prema objavi: kuća od 70 m² na placu od 250 m². Dnevna soba, tri sobe, kupatilo i ostava. Potrebno je potpuno renoviranje. Ograđen plac, parking, gradska voda i septička jama. Broj spavaćih soba nije posebno naveden. Pravni status nije provjeren."
+    }
+  },
+  {
+    "id": "1.305",
+    "city": "Bar",
+    "area": 40,
+    "beds": 1,
+    "sea": 700,
+    "price": 130000,
+    "type": "apartment",
+    "deal": "buy",
+    "post": 11777,
+    "photos": [
+      "a0286767a964f930",
+      "b41f65448b84ddf0",
+      "efc6b7df25eba6fe",
+      "post-11777-4",
+      "post-11777-5",
+      "post-11777-6"
+    ],
+    "title": {
+      "ru": "Квартира с террасой недалеко от моря",
+      "en": "An apartment with a terrace near the sea",
+      "me": "Stan sa terasom nedaleko od mora"
+    },
+    "description": {
+      "ru": "В публикации указаны 40 м², нижний уровень дома, прихожая, гостиная с кухней, отдельная спальня, санузел и терраса. Квартира представлена меблированной и оснащённой бытовой техникой. До моря — 700 м.",
+      "en": "The post lists 40 m² on the lower level, an entrance hall, open-plan kitchen and living room, separate bedroom, bathroom and terrace. Presented furnished and equipped with appliances. The quoted distance to the sea is 700 m.",
+      "me": "U objavi su navedeni 40 m² na donjem nivou zgrade, hodnik, dnevni boravak sa kuhinjom, odvojena spavaća soba, kupatilo i terasa. Stan je predstavljen kao namješten i opremljen aparatima. Do mora je navedeno 700 m."
+    }
+  },
+  {
+    "id": "1.306",
+    "city": "Bar",
+    "area": 85,
+    "beds": 2,
+    "sea": 300,
+    "price": 200000,
+    "type": "apartment",
+    "deal": "buy",
+    "post": 11783,
+    "photos": [
+      "45d65325a61e8e1e",
+      "43b40166e27db39b",
+      "46c1f23aef9b5140",
+      "post-11783-4",
+      "post-11783-5",
+      "post-11783-6"
+    ],
+    "title": {
+      "ru": "Квартира с панорамной террасой",
+      "en": "An apartment with a panoramic terrace",
+      "me": "Stan sa panoramskom terasom"
+    },
+    "description": {
+      "ru": "По публикации: 85 м² в центре Бара, две спальни, гостиная, кухня-столовая, санузел и ванная комната, гардеробная и большая терраса с видом на море и город. Западная сторона. Указанное расстояние до моря — 300 м.",
+      "en": "According to the post: 85 m² in central Bar, two bedrooms, living room, kitchen-dining room, a WC and bathroom, wardrobe room and large terrace overlooking the sea and city. West-facing. Quoted distance to the sea: 300 m.",
+      "me": "Prema objavi: 85 m² u centru Bara, dvije spavaće sobe, dnevni boravak, kuhinja sa trpezarijom, toalet i kupatilo, garderober i velika terasa sa pogledom na more i grad. Zapadna strana. Navedena udaljenost od mora: 300 m."
+    }
+  },
+  {
+    "id": "1.292",
+    "city": "Bar",
+    "area": 33,
+    "beds": 0,
+    "sea": 200,
+    "price": 100000,
+    "type": "apartment",
+    "deal": "buy",
+    "post": 11724,
+    "photos": [
+      "8c6e5b02ca6aaf59",
+      "bc5c8d9e475f8eca",
+      "82b1c64430305832",
+      "post-11724-4",
+      "post-11724-5",
+      "post-11724-6"
+    ],
+    "title": {
+      "ru": "Студия с видом на море в центре Бара",
+      "en": "A sea-view studio in central Bar",
+      "me": "Garsonjera u centru Bara sa pogledom na more"
+    },
+    "description": {
+      "ru": "Студия 33 м² плюс терраса. По публикации — девятый этаж, не последний, в доме два лифта. Указаны мебель, бытовая техника и вид на море. До моря — 200 м. Площадь террасы отдельно не указана.",
+      "en": "A 33 m² studio plus a terrace. According to the post, it is on the ninth floor, below the top floor, with two lifts in the building. Furniture, appliances and a sea view are listed. Distance to the sea: 200 m. The terrace area is not specified separately.",
+      "me": "Garsonjera od 33 m² i terasa. Prema objavi, deveti sprat, nije posljednji, u zgradi su dva lifta. Navedeni su namještaj, aparati i pogled na more. Do mora: 200 m. Površina terase nije posebno navedena."
+    }
+  },
+  {
+    "id": "1.296",
+    "city": "Bar",
+    "area": 129,
+    "beds": 4,
+    "sea": 700,
+    "price": 185000,
+    "type": "house",
+    "deal": "buy",
+    "post": 11734,
+    "photos": [
+      "48c2bedabfe410f0",
+      "31bc0c7980f1d400",
+      "15f94bdc07115077",
+      "post-11734-4",
+      "post-11734-5",
+      "post-11734-6"
+    ],
+    "title": {
+      "ru": "Трёхэтажный дом с видом на море",
+      "en": "A three-storey house with a sea view",
+      "me": "Trospratna kuća sa pogledom na more"
+    },
+    "description": {
+      "ru": "В публикации указаны общая площадь 129 м², жилая — 100 м², участок — 154 м². Летняя кухня на первом этаже, гостиная и спальня на втором, три спальни и терраса на третьем. Есть внутренняя лестница, плодовые деревья и парковка. Состояние и юридический статус не проверены.",
+      "en": "The post lists 129 m² total area, 100 m² living area and a 154 m² plot. A summer kitchen on the first level, living room and one bedroom on the second, three bedrooms and a terrace on the third. Internal stairs, fruit trees and parking are mentioned. Condition and legal status are unverified.",
+      "me": "U objavi su navedeni ukupna površina 129 m², stambena 100 m² i plac 154 m². Ljetnja kuhinja na prvom nivou, dnevna i jedna spavaća soba na drugom, tri spavaće sobe i terasa na trećem. Navedeni su unutrašnje stepenice, voćke i parking. Stanje i pravni status nijesu provjereni."
+    }
+  },
+  {
+    "id": "1.288",
+    "city": "Utjeha",
+    "area": 115,
+    "beds": 5,
+    "sea": 900,
+    "price": 185000,
+    "type": "house",
+    "deal": "buy",
+    "post": 11696,
+    "photos": [
+      "dc501855106a9346",
+      "978eb6802b918180",
+      "f44a8bca23239a72",
+      "post-11696-4",
+      "post-11696-5",
+      "post-11696-6"
+    ],
+    "title": {
+      "ru": "Двухэтажный дом с садом в Утехе",
+      "en": "A two-storey garden house in Utjeha",
+      "me": "Dvospratna kuća sa vrtom u Utjehi"
+    },
+    "description": {
+      "ru": "По публикации: дом 115 м² на участке 246 м². На первом этаже две спальни, на втором — три; есть гостиные, террасы и летняя кухня. Указаны мебель, гараж, парковка, резервуары для воды и септик, вид на море и горы. До моря — 900 м. Юридический статус не проверен.",
+      "en": "According to the post: a 115 m² house on a 246 m² plot. Two bedrooms on the first level and three on the second, with living rooms, terraces and a summer kitchen. Furniture, garage, parking, water tanks, septic tank, sea and mountain views are mentioned. Sea: 900 m. Legal status is unverified.",
+      "me": "Prema objavi: kuća od 115 m² na placu od 246 m². Dvije spavaće sobe na prvom i tri na drugom nivou, dnevne sobe, terase i ljetnja kuhinja. Navedeni su namještaj, garaža, parking, rezervoari za vodu, septička jama i pogled na more i planine. More: 900 m. Pravni status nije provjeren."
+    }
+  }
+]
