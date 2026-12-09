@@ -72,7 +72,7 @@ for (const [localeIndex, lang] of locales.entries()) {
     const languages = locales.map(other => `<a aria-label="${{ru:'Русский',en:'English',me:'Crnogorski'}[other]}" href="${prefix}${other==='ru'?'':other+'/'}${id==='index'?'':route(id)}"${lang===other?' aria-current="true"':''}>${other.toUpperCase()}</a>`).join('');
     const url = base + (id === 'index' ? '' : route(id));
     writeFileSync(new URL(id+'.html',dir),`<!doctype html>
-<html lang="${lang==='me'?'sr-Latn-ME':lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#122927"><title>${escape(title)} | Best Deal Real Estate</title><meta name="description" content="${escape(description)}"><link rel="canonical" href="${url}"><link rel="icon" href="${prefix}assets/logo.png"><link rel="stylesheet" href="${prefix}assets/site.css?v=1"><script src="${prefix}assets/site.js?v=1" defer></script></head>
+<html lang="${lang==='me'?'sr-Latn-ME':lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#17358b"><title>${escape(title)} | Best Deal Real Estate</title><meta name="description" content="${escape(description)}"><link rel="canonical" href="${url}"><link rel="icon" href="${prefix}assets/logo.png"><link rel="stylesheet" href="${prefix}assets/site.css?v=2"><script src="${prefix}assets/site.js?v=2" defer></script></head>
 <body data-save="${text('Добавить в избранное','Save property','Sačuvajte nekretninu')}" data-unsave="${text('Убрать из избранного','Remove saved property','Uklonite iz sačuvanih')}">
 <a class="skip" href="#main">${text('К содержанию','Skip to content','Preskočite na sadržaj')}</a>
 <header><div class="wrap header-inner">${brand}<button type="button" class="menu-toggle" aria-controls="primary" aria-expanded="false">${text('Меню','Menu','Meni')}</button><nav id="primary" aria-label="${text('Основное меню','Main navigation','Glavna navigacija')}">${nav}<a class="mobile-contact" href="${route('contact')}">${label('contact')}</a></nav><div class="header-end"><div class="languages">${languages}</div><a class="saved-nav" href="${route('saved')}" aria-label="${label('saved')}"><span aria-hidden="true">♡</span></a>${button(route('contact'),text('Связаться','Get in touch','Kontakt'),'button header-contact')}</div></div></header>
@@ -84,12 +84,27 @@ for (const [localeIndex, lang] of locales.entries()) {
   };
 
   const lead = text('Квартиры и дома на побережье Черногории. Изучите фотографии, сравните локации и найдите варианты для просмотра.','Apartments and houses on the Montenegrin coast. Browse photographs, compare locations and shortlist places to visit.','Stanovi i kuće na crnogorskom primorju. Pogledajte fotografije, uporedite lokacije i izaberite nekretnine za obilazak.');
+  const featured = properties[1];
+  const search = `<form class="quick-search" action="${route('catalog')}" method="get" aria-label="${text('Подбор недвижимости','Property search','Pretraga nekretnina')}">
+    <label>${text('Локация','Location','Lokacija')}<select name="city"><option value="">${text('Всё побережье','All locations','Sve lokacije')}</option>${Object.keys(cities).map(name=>`<option value="${name}">${city(name)}</option>`).join('')}</select></label>
+    <label>${text('Тип объекта','Property type','Vrsta nekretnine')}<select name="type"><option value="">${text('Любой','Any','Sve')}</option><option value="apartment">${type({type:'apartment'})}</option><option value="house">${type({type:'house'})}</option></select></label>
+    <label>${text('Бюджет до, €','Budget up to, €','Budžet do, €')}<input type="number" name="budget" min="0" inputmode="numeric" placeholder="${text('Любой','Any','Sve')}"></label>
+    <button class="button" type="submit">${text('Подобрать объекты','Find properties','Pronađite nekretnine')} <span aria-hidden="true">→</span></button>
+  </form>`;
   record('index',local(heroTitle),`
-  <section class="hero"><img class="hero-photo" src="${prefix}assets/adriatic.webp" alt="" fetchpriority="high"><div class="wrap hero-content">
-  <p class="kicker">${text('Черногория · Побережье','Montenegro · The coast','Crna Gora · Primorje')}</p><h1>${local(heroTitle)}</h1><p class="hero-lead">${lead}</p>
-  <div class="actions">${button(route('catalog'),text('Смотреть каталог','Explore properties','Pogledajte ponudu'),'button cream')}${button(route('locations'),text('Выбрать локацию','Explore locations','Istražite lokacije'),'button transparent')}</div>
-  </div><span class="hero-caption">${text('Иллюстрация побережья','Illustration of the coast','Ilustracija primorja')}</span></section>
-  ${block(text('Объекты у моря','Properties by the sea','Nekretnine pored mora'),cards([properties[1],properties[2],properties[8]]),button(route('catalog'),text('Весь каталог','Full catalogue','Sva ponuda'),'inline-link'))}
+  <section class="start wrap">
+    <div class="start-copy">
+      <h1>${text('Найдите свой дом <em>в Черногории</em>','Find your home <em>in Montenegro</em>','Pronađite dom <em>u Crnoj Gori</em>')}</h1>
+      <p>${text('Сравните квартиры и дома в Баре, Сутоморе и Утехе. Начните с локации и бюджета.','Compare apartments and houses in Bar, Sutomore and Utjeha. Start with a location and budget.','Uporedite stanove i kuće u Baru, Sutomoru i Utjehi. Počnite od lokacije i budžeta.')}</p>
+      <div class="start-cities">${Object.keys(cities).map(name=>button(route(areaRoute(name)),city(name),'city-link')).join('')}</div>
+    </div>
+    <a class="start-feature" href="${route(slug(featured))}">
+      ${image(featured,'',true)}
+      <div class="start-feature-label"><div><p>${city(featured.city)} · ${type(featured)}</p><h2>${escape(featured.title[lang])}</h2></div><strong>${price(featured)}</strong></div>
+    </a>
+    ${search}
+  </section>
+  ${block(text('Объекты у моря','Properties by the sea','Nekretnine pored mora'),cards([properties[2],properties[0],properties[8]]),button(route('catalog'),text('Весь каталог','Full catalogue','Sva ponuda'),'inline-link'))}
   <section class="region-band">${block(text('Три локации на побережье','Three coastal locations','Tri lokacije na primorju'),cityCards())}</section>
   ${block(text('Готовитесь к просмотру?','Preparing for a viewing?','Spremate se za obilazak?'),`<p class="lead">${local(guide[2][1])}</p>`,button(route('guide'),label('guide'),'inline-link'))}`,lead);
 

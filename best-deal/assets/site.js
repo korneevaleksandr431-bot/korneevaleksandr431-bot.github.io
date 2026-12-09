@@ -63,6 +63,15 @@ if (filters) {
     $('#result-count').textContent = String(visible.length);
     $('#no-results').hidden = visible.length > 0;
   }
+  const params = new URLSearchParams(location.search);
+  for (const name of ['city', 'type', 'budget']) {
+    const field = filters.elements.namedItem(name);
+    const value = params.get(name);
+    if (value === null || value === '') continue;
+    if (field instanceof HTMLSelectElement && [...field.options].some(option => option.value === value)) field.value = value;
+    if (field instanceof HTMLInputElement && /^\d+$/.test(value)) field.value = value;
+  }
+  refresh();
   filters.addEventListener('input', refresh);
   filters.addEventListener('reset', () => requestAnimationFrame(refresh));
 }
