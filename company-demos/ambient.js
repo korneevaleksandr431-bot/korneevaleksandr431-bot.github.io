@@ -7,7 +7,7 @@ const root=document.documentElement;
 const english=root.lang==='en';
 root.style.setProperty('--ambient-phase',(-((Date.now()/1000)%56)).toFixed(2)+'s');
 let point={x:innerWidth*.5,y:innerHeight*.35},frame=0;
-function paint(){frame=0;root.style.setProperty('--glow-x',point.x+'px');root.style.setProperty('--glow-y',point.y+'px');root.style.setProperty('--ambient-hue',Math.min(25,scrollY/100)+'deg')}
+function paint(){frame=0;root.style.setProperty('--glow-x',point.x+'px');root.style.setProperty('--glow-y',point.y+'px');root.style.setProperty('--ambient-intensity',String(1+Math.min(.18,scrollY/10000)))}
 function schedule(){if(!frame&&!reduced.matches)frame=requestAnimationFrame(paint)}
 document.addEventListener('pointermove',e=>{if(fine.matches){point={x:e.clientX,y:e.clientY};schedule()}},{passive:true});
 addEventListener('scroll',schedule,{passive:true});
