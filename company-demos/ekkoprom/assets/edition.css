@@ -330,3 +330,220 @@ main { background-color:var(--paper); }
   .resource-grid { grid-template-columns:1fr; }
   .inner-copy h1 { overflow-wrap:anywhere; }
 }
+/* Each palette follows the brand accents used by the company. */
+:root {
+  color-scheme:dark;
+  --canvas:#190d12;
+  --surface:#361c24;
+  --panel:#512632;
+  --field-surface:#2e1821;
+  --ink:#fff1f0;
+  --muted:#e4c6ca;
+  --accent:#ffb6ac;
+  --line:#b96c765d;
+  --light:#ffd0c7;
+  --button:#a62127;
+  --button-end:#751d33;
+  --glow:#d03540;
+  --glow-edge:#de7962;
+  --media-mat:#d7a399;
+  --veil:#270c14;
+  --texture-angle:118deg;
+  --glow-x:17%;
+  --glow-y:17%;
+}
+[data-site=rus-stroy] {
+  --canvas:#0d1426; --surface:#212f4f; --panel:#2b3b63; --field-surface:#17243d;
+  --ink:#f3f5ff; --muted:#cdd7f1; --accent:#c0d0ff; --line:#829bd168; --light:#e2e8ff;
+  --button:#394e92; --button-end:#293b70; --glow:#4965c1; --glow-edge:#826194; --veil:#12192f;
+  --texture-angle:62deg; --glow-x:76%; --glow-y:15%;
+}
+[data-site=opttehsnab] {
+  --canvas:#1b100d; --surface:#3b2019; --panel:#522a21; --field-surface:#321d18;
+  --ink:#fff2e8; --muted:#ebcfc2; --accent:#ffba94; --line:#bf795d63; --light:#ffdbc8;
+  --button:#9e2620; --button-end:#74201f; --glow:#bd352a; --glow-edge:#e88a39; --media-mat:#d8aa91; --veil:#250f10;
+  --texture-angle:146deg; --glow-x:86%; --glow-y:29%;
+}
+[data-site=estedent] {
+  --canvas:#1c1028; --surface:#372245; --panel:#4e2e62; --field-surface:#2e1d3c;
+  --ink:#fcf1ff; --muted:#eccee9; --accent:#f3bde5; --line:#c08bc66a; --light:#ffdbf4;
+  --button:#785098; --button-end:#78366b; --glow:#905eb7; --glow-edge:#c771a8; --veil:#291436;
+  --texture-angle:32deg; --glow-x:32%; --glow-y:19%;
+}
+html { background:var(--canvas); }
+body { position:relative; isolation:isolate; color:var(--ink); background:var(--canvas); }
+body::before {
+  content:"";
+  position:fixed;
+  z-index:-1;
+  inset:-12%;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse at var(--glow-x) var(--glow-y),color-mix(in srgb,var(--glow) 49%,transparent),transparent 58%),
+    radial-gradient(ellipse at 86% 76%,color-mix(in srgb,var(--glow-edge) 36%,transparent),transparent 59%),
+    linear-gradient(var(--texture-angle),var(--canvas),var(--surface) 63%,var(--canvas));
+  animation:brand-wash 28s ease-in-out infinite alternate;
+}
+@keyframes brand-wash {
+  from { transform:scale(1.015) translate(-1%,-1%); }
+  to { transform:scale(1.055) translate(2%,2%); }
+}
+main { background:transparent; }
+body>header {
+  background:color-mix(in srgb,var(--canvas) 82%,var(--surface));
+  border-color:var(--line);
+}
+.brand strong { color:var(--light); }
+.brand small,.meta,.card-note,.small,.results,.intro p,.feature-copy p,.resource-grid span,.route-list span,.department-grid span,.editorial-rows p,.editorial-split p,.image-note figcaption {
+  color:var(--muted);
+}
+.nav-request,.menu,header nav a,.crumb { color:var(--ink); }
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible {
+  outline-color:var(--light);
+}
+.wide-hero,.wide-hero.bright,.inner-hero,[data-site=estedent] .inner-hero {
+  color:var(--ink);
+  background:var(--canvas);
+}
+.wide-hero::before,
+[data-site=rus-stroy] .wide-hero::before,
+[data-site=opttehsnab] .wide-hero::before,
+.wide-hero.bright::before,.inner-hero::before {
+  background:
+    linear-gradient(90deg,color-mix(in srgb,var(--veil) 96%,transparent),color-mix(in srgb,var(--veil) 77%,transparent) 48%,color-mix(in srgb,var(--veil) 25%,transparent) 85%),
+    linear-gradient(0deg,var(--canvas),transparent 44%);
+}
+.wide-hero .meta,.wide-hero.bright .meta,.wide-hero .lead,.wide-hero.bright .lead,.inner-copy p,[data-site=estedent] .inner-copy p {
+  color:var(--ink);
+}
+.wide-hero h1,.inner-copy h1 { text-shadow:0 3px 24px var(--veil); }
+.wide-hero .wide-credit,.wide-hero.bright .wide-credit,.inner-hero .wide-credit,[data-site=estedent] .inner-hero .wide-credit {
+  color:var(--ink);
+  background:color-mix(in srgb,var(--canvas) 90%,transparent);
+  padding:.25rem .55rem;
+  border:1px solid var(--line);
+  border-radius:5px;
+}
+.band,.feature-band {
+  background:
+    repeating-linear-gradient(var(--texture-angle),transparent 0 124px,color-mix(in srgb,var(--light) 9%,transparent) 125px,transparent 126px),
+    radial-gradient(ellipse at 87% 22%,color-mix(in srgb,var(--glow) 30%,transparent),transparent 75%),
+    color-mix(in srgb,var(--canvas) 57%,transparent);
+  border-block:1px solid var(--line);
+}
+[data-site=rus-stroy] .feature-band {
+  background:
+    linear-gradient(130deg,color-mix(in srgb,var(--glow) 22%,transparent) 20%,transparent 20%),
+    linear-gradient(155deg,var(--surface),var(--canvas));
+}
+[data-site=opttehsnab] .band {
+  background:
+    linear-gradient(107deg,color-mix(in srgb,var(--glow-edge) 17%,transparent),transparent 55%),
+    repeating-linear-gradient(90deg,transparent 0 84px,color-mix(in srgb,var(--light) 7%,transparent) 85px,transparent 86px),
+    color-mix(in srgb,var(--canvas) 71%,transparent);
+}
+[data-site=estedent] .feature-band,.clinic-visit {
+  background:
+    radial-gradient(ellipse at 90% 30%,color-mix(in srgb,var(--glow-edge) 37%,transparent),transparent 74%),
+    linear-gradient(145deg,var(--surface),var(--canvas));
+}
+#questions.section-anchor {
+  background:
+    radial-gradient(ellipse at 77% 19%,color-mix(in srgb,var(--glow) 32%,transparent),transparent 76%),
+    linear-gradient(120deg,var(--canvas),var(--surface));
+  border-block:1px solid var(--line);
+}
+#questions.section-anchor+.section {
+  position:relative;
+  isolation:isolate;
+}
+#questions.section-anchor+.section::before {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:1.75rem -1.3rem;
+  border-radius:var(--radius);
+  background:linear-gradient(130deg,color-mix(in srgb,var(--panel) 59%,transparent),color-mix(in srgb,var(--surface) 29%,transparent));
+  border:1px solid var(--line);
+  pointer-events:none;
+}
+.card,.visual-card,.department-grid a,.team-grid article,.resource-grid>a,.image-note,.clinic-visit figure,.detail-copy,.request-form,.filters {
+  color:var(--ink);
+  background:linear-gradient(145deg,var(--panel),var(--surface) 70%);
+  border-color:var(--line);
+  box-shadow:0 13px 32px #0003;
+}
+[data-site=ekkoprom] .visual-card,[data-site=opttehsnab] .department-grid a { border-color:var(--line); }
+.resource-grid>a:hover,.department-grid a:hover,.card:hover { border-color:var(--accent); }
+.resource-grid b,.route-list b,.contact-grid a:not(.source) { color:var(--accent); }
+[data-site=estedent] .route-list a {
+  background:linear-gradient(145deg,var(--panel),var(--surface));
+  border-color:var(--line);
+}
+[data-site=estedent] .route-list a:hover,.route-list a:hover,.chip:hover { background:var(--panel); }
+.chip,.menu {
+  background:var(--field-surface);
+  border-color:var(--line);
+  color:var(--light);
+}
+.card-photo,.photo-grid button { background:var(--field-surface); }
+[data-site=ekkoprom] :is(.card-photo,.visual-card,.photo-grid button),
+[data-site=opttehsnab] :is(.card-photo,.visual-card,.photo-grid button,.department-photo) {
+  isolation:isolate;
+  background:var(--media-mat);
+}
+[data-site=ekkoprom] .visual-card span,[data-site=opttehsnab] .visual-card span {
+  background:linear-gradient(145deg,var(--panel),var(--surface));
+}
+[data-site=opttehsnab] .department-photo { display:block; overflow:hidden; border-radius:3px; }
+[data-site=ekkoprom] :is(.card-photo,.visual-card,.photo-grid button) img,
+[data-site=opttehsnab] :is(.card-photo,.visual-card,.photo-grid button,.department-photo) img {
+  mix-blend-mode:multiply;
+}
+.compare-scroll table { background:var(--surface); }
+.compare-scroll thead { background:var(--panel); }
+input,select,textarea,select option {
+  background:var(--field-surface);
+  color:var(--ink);
+  border-color:var(--line);
+}
+input::placeholder,textarea::placeholder { color:var(--muted); opacity:.86; }
+.button,.wide-hero .button:not(.secondary),.panel-inner .button,.close-panel .button,
+[data-site=ekkoprom] .wide-hero .button:not(.secondary),[data-site=rus-stroy] .wide-hero .button:not(.secondary) {
+  background:linear-gradient(125deg,var(--button),var(--button-end));
+  color:#fff;
+  border-color:color-mix(in srgb,var(--light) 46%,transparent);
+}
+.button.secondary,.wide-hero .button.secondary,.wide-hero.bright .button.secondary {
+  color:var(--light);
+  background:color-mix(in srgb,var(--field-surface) 86%,transparent);
+  border-color:var(--line);
+}
+.button.secondary:hover,.button[data-add][aria-pressed=true] {
+  color:var(--ink);
+  background:var(--panel);
+  border-color:var(--accent);
+}
+.count { color:var(--light); background:var(--field-surface); }
+.wide-panel,.close-panel {
+  background:
+    linear-gradient(var(--texture-angle),color-mix(in srgb,var(--glow) 28%,transparent),transparent 60%),
+    linear-gradient(120deg,var(--panel),var(--canvas));
+  color:var(--ink);
+  border-block:1px solid var(--line);
+}
+footer { background:color-mix(in srgb,var(--canvas) 88%,var(--surface)); border-top:1px solid var(--line); }
+#viewer { background:var(--surface); color:var(--ink); }
+.status { background:var(--button-end); }
+@media (max-width:760px) {
+  header nav { background:var(--canvas); }
+  .wide-hero::before,
+  [data-site=rus-stroy] .wide-hero::before,
+  [data-site=opttehsnab] .wide-hero::before,
+  .wide-hero.bright::before,.inner-hero::before {
+    background:linear-gradient(90deg,color-mix(in srgb,var(--veil) 94%,transparent),color-mix(in srgb,var(--veil) 64%,transparent)),
+      linear-gradient(0deg,var(--canvas),transparent 48%);
+  }
+  #questions.section-anchor+.section::before { inset:1rem -.4rem; }
+}
+@media (prefers-reduced-motion:reduce) { body::before { animation:none; } }
